@@ -1,6 +1,6 @@
 # Hi, I'm Samiullah Popalzai 👋
 
-**Full-Stack WordPress Engineer** · **Toptal-Verified WordPress Developer**
+**Senior WordPress Developer** · **Toptal-Verified WordPress Developer**
 
 I build WordPress the whole way through — custom themes, plugins, Gutenberg
 blocks, WooCommerce extensions, and the REST API and database layer underneath them.
